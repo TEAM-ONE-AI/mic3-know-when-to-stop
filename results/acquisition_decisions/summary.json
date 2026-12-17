@@ -1,0 +1,376 @@
+{
+  "n": 133,
+  "acquired": 36,
+  "not_acquired": 97,
+  "policy": "Frozen extended frame_ridge lambda1 full accept; all 36 selected optional SE_low. Hindsight labels computed after fixed decisions, not implementation input.",
+  "definitions": {
+    "benefit_any_positive": "Actual error decreases if low SE is added, ignoring cost, threshold >1e-10 pp. No-change is not beneficial.",
+    "benefit_cost_adjusted": "Actual SE_low error reduction exceeds lambda1 \u00d7 extra relative cost (same penalty in policy), no-change and below-cost gain not beneficial.",
+    "benefit_rescue": "Initially outside 5 pp and counterfactual SE_low brings it within 5 pp.",
+    "any_view_benefit_cost_adjusted": "At least one available alternative view would have positive net cost-adjusted gain, oracle hindsight only; selected views are all SE_low."
+  },
+  "matrices": {
+    "benefit_any_positive": {
+      "TP_acquire_beneficial": {
+        "n": 21,
+        "roi_weight": 1.8171717171717172,
+        "mean_signed_gain_pp": 8.12705017271496
+      },
+      "FP_acquire_not_beneficial": {
+        "n": 15,
+        "roi_weight": 1.2853535353535352,
+        "mean_signed_gain_pp": -1.7464844385782878
+      },
+      "FN_skip_beneficial": {
+        "n": 44,
+        "roi_weight": 3.984848484848485,
+        "mean_signed_gain_pp": 2.6506115089763296
+      },
+      "TN_skip_not_beneficial": {
+        "n": 53,
+        "roi_weight": 4.9126262626262625,
+        "mean_signed_gain_pp": -2.4487981256449
+      }
+    },
+    "benefit_cost_adjusted": {
+      "TP_acquire_beneficial": {
+        "n": 20,
+        "roi_weight": 1.7338383838383837,
+        "mean_signed_gain_pp": 8.516745567321777
+      },
+      "FP_acquire_not_beneficial": {
+        "n": 16,
+        "roi_weight": 1.3686868686868685,
+        "mean_signed_gain_pp": -1.6165077686309814
+      },
+      "FN_skip_beneficial": {
+        "n": 30,
+        "roi_weight": 2.7409090909090907,
+        "mean_signed_gain_pp": 3.645345369974772
+      },
+      "TN_skip_not_beneficial": {
+        "n": 67,
+        "roi_weight": 6.156565656565657,
+        "mean_signed_gain_pp": -1.8286530651263337
+      }
+    },
+    "benefit_rescue": {
+      "TP_acquire_beneficial": {
+        "n": 5,
+        "roi_weight": 0.41666666666666663,
+        "mean_signed_gain_pp": 6.173057556152344
+      },
+      "FP_acquire_not_beneficial": {
+        "n": 31,
+        "roi_weight": 2.6858585858585857,
+        "mean_signed_gain_pp": 3.6646935247605845
+      },
+      "FN_skip_beneficial": {
+        "n": 8,
+        "roi_weight": 0.7227272727272728,
+        "mean_signed_gain_pp": 4.893767833709717
+      },
+      "TN_skip_not_beneficial": {
+        "n": 89,
+        "roi_weight": 8.174747474747475,
+        "mean_signed_gain_pp": -0.5877476059988643
+      }
+    },
+    "any_view_benefit_cost_adjusted": {
+      "TP_acquire_beneficial": {
+        "n": 20,
+        "roi_weight": 1.7338383838383837,
+        "mean_signed_gain_pp": 8.516745567321777
+      },
+      "FP_acquire_not_beneficial": {
+        "n": 16,
+        "roi_weight": 1.3686868686868685,
+        "mean_signed_gain_pp": -1.6165077686309814
+      },
+      "FN_skip_beneficial": {
+        "n": 30,
+        "roi_weight": 2.7409090909090907,
+        "mean_signed_gain_pp": 3.645345369974772
+      },
+      "TN_skip_not_beneficial": {
+        "n": 67,
+        "roi_weight": 6.156565656565657,
+        "mean_signed_gain_pp": -1.8286530651263337
+      }
+    }
+  },
+  "per_state": {
+    "AsCast": {
+      "benefit_any_positive": {
+        "TP_acquire_beneficial": {
+          "n": 6,
+          "roi_weight": 0.5393939393939394,
+          "mean_signed_gain_pp": 11.194431781768799
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 2,
+          "roi_weight": 0.17424242424242425,
+          "mean_signed_gain_pp": -1.2336254119873047
+        },
+        "FN_skip_beneficial": {
+          "n": 20,
+          "roi_weight": 1.8590909090909091,
+          "mean_signed_gain_pp": 3.1005167961120605
+        },
+        "TN_skip_not_beneficial": {
+          "n": 16,
+          "roi_weight": 1.4272727272727272,
+          "mean_signed_gain_pp": -3.3878087997436523
+        }
+      },
+      "benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 6,
+          "roi_weight": 0.5393939393939394,
+          "mean_signed_gain_pp": 11.194431781768799
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 2,
+          "roi_weight": 0.17424242424242425,
+          "mean_signed_gain_pp": -1.2336254119873047
+        },
+        "FN_skip_beneficial": {
+          "n": 16,
+          "roi_weight": 1.5030303030303032,
+          "mean_signed_gain_pp": 3.7563517689704895
+        },
+        "TN_skip_not_beneficial": {
+          "n": 20,
+          "roi_weight": 1.7833333333333334,
+          "mean_signed_gain_pp": -2.614811658859253
+        }
+      },
+      "benefit_rescue": {
+        "TP_acquire_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 8,
+          "roi_weight": 0.7136363636363636,
+          "mean_signed_gain_pp": 8.087417483329773
+        },
+        "FN_skip_beneficial": {
+          "n": 5,
+          "roi_weight": 0.4575757575757576,
+          "mean_signed_gain_pp": 4.386558532714844
+        },
+        "TN_skip_not_beneficial": {
+          "n": 31,
+          "roi_weight": 2.8287878787878786,
+          "mean_signed_gain_pp": -0.4557225012010144
+        }
+      },
+      "any_view_benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 6,
+          "roi_weight": 0.5393939393939394,
+          "mean_signed_gain_pp": 11.194431781768799
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 2,
+          "roi_weight": 0.17424242424242425,
+          "mean_signed_gain_pp": -1.2336254119873047
+        },
+        "FN_skip_beneficial": {
+          "n": 16,
+          "roi_weight": 1.5030303030303032,
+          "mean_signed_gain_pp": 3.7563517689704895
+        },
+        "TN_skip_not_beneficial": {
+          "n": 20,
+          "roi_weight": 1.7833333333333334,
+          "mean_signed_gain_pp": -2.614811658859253
+        }
+      }
+    },
+    "Q980_0h_WC": {
+      "benefit_any_positive": {
+        "TP_acquire_beneficial": {
+          "n": 15,
+          "roi_weight": 1.2777777777777777,
+          "mean_signed_gain_pp": 6.900097529093425
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 13,
+          "roi_weight": 1.1111111111111112,
+          "mean_signed_gain_pp": -1.8253858272845929
+        },
+        "FN_skip_beneficial": {
+          "n": 4,
+          "roi_weight": 0.3333333333333333,
+          "mean_signed_gain_pp": 1.557391881942749
+        },
+        "TN_skip_not_beneficial": {
+          "n": 13,
+          "roi_weight": 1.2777777777777777,
+          "mean_signed_gain_pp": -2.478920496427096
+        }
+      },
+      "benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 14,
+          "roi_weight": 1.1944444444444444,
+          "mean_signed_gain_pp": 7.369165761130197
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 14,
+          "roi_weight": 1.1944444444444444,
+          "mean_signed_gain_pp": -1.6712052481515067
+        },
+        "FN_skip_beneficial": {
+          "n": 2,
+          "roi_weight": 0.16666666666666666,
+          "mean_signed_gain_pp": 2.8665661811828613
+        },
+        "TN_skip_not_beneficial": {
+          "n": 15,
+          "roi_weight": 1.4444444444444444,
+          "mean_signed_gain_pp": -2.115302085876465
+        }
+      },
+      "benefit_rescue": {
+        "TP_acquire_beneficial": {
+          "n": 5,
+          "roi_weight": 0.41666666666666663,
+          "mean_signed_gain_pp": 6.173057556152344
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 23,
+          "roi_weight": 1.972222222222222,
+          "mean_signed_gain_pp": 2.126354756562606
+        },
+        "FN_skip_beneficial": {
+          "n": 1,
+          "roi_weight": 0.08333333333333333,
+          "mean_signed_gain_pp": 4.063296318054199
+        },
+        "TN_skip_not_beneficial": {
+          "n": 16,
+          "roi_weight": 1.5277777777777777,
+          "mean_signed_gain_pp": -1.8787309527397156
+        }
+      },
+      "any_view_benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 14,
+          "roi_weight": 1.1944444444444444,
+          "mean_signed_gain_pp": 7.369165761130197
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 14,
+          "roi_weight": 1.1944444444444444,
+          "mean_signed_gain_pp": -1.6712052481515067
+        },
+        "FN_skip_beneficial": {
+          "n": 2,
+          "roi_weight": 0.16666666666666666,
+          "mean_signed_gain_pp": 2.8665661811828613
+        },
+        "TN_skip_not_beneficial": {
+          "n": 15,
+          "roi_weight": 1.4444444444444444,
+          "mean_signed_gain_pp": -2.115302085876465
+        }
+      }
+    },
+    "Q980_9h_AC": {
+      "benefit_any_positive": {
+        "TP_acquire_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FN_skip_beneficial": {
+          "n": 20,
+          "roi_weight": 1.7924242424242425,
+          "mean_signed_gain_pp": 2.4193501472473145
+        },
+        "TN_skip_not_beneficial": {
+          "n": 24,
+          "roi_weight": 2.2075757575757575,
+          "mean_signed_gain_pp": -1.8064747254053752
+        }
+      },
+      "benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FN_skip_beneficial": {
+          "n": 12,
+          "roi_weight": 1.0712121212121213,
+          "mean_signed_gain_pp": 3.627133369445801
+        },
+        "TN_skip_not_beneficial": {
+          "n": 32,
+          "roi_weight": 2.9287878787878787,
+          "mean_signed_gain_pp": -1.2029372155666351
+        }
+      },
+      "benefit_rescue": {
+        "TP_acquire_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FN_skip_beneficial": {
+          "n": 2,
+          "roi_weight": 0.18181818181818182,
+          "mean_signed_gain_pp": 6.577026844024658
+        },
+        "TN_skip_not_beneficial": {
+          "n": 42,
+          "roi_weight": 3.8181818181818183,
+          "mean_signed_gain_pp": -0.1933915274483817
+        }
+      },
+      "any_view_benefit_cost_adjusted": {
+        "TP_acquire_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FP_acquire_not_beneficial": {
+          "n": 0,
+          "roi_weight": 0,
+          "mean_signed_gain_pp": null
+        },
+        "FN_skip_beneficial": {
+          "n": 12,
+          "roi_weight": 1.0712121212121213,
+          "mean_signed_gain_pp": 3.627133369445801
+        },
+        "TN_skip_not_beneficial": {
+          "n": 32,
+          "roi_weight": 2.9287878787878787,
+          "mean_signed_gain_pp": -1.2029372155666351
+        }
+      }
+    }
+  },
+  "ties": 0,
+  "limitation": "133 repeated groups, 12 physical ROI identities, 3 states. Counterfactual comparison using recorded registered images and true reference errors, not observable at decision time; exploratory."
+}

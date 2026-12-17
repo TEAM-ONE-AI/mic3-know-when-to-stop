@@ -1,0 +1,173 @@
+{
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "Pillow": "12.2.0",
+    "pytest": "9.1.1",
+    "matplotlib": "3.10.8"
+  },
+  "runs": {
+    "measurement": {
+      "source_sha256": "4d56079fdf858fbd07a69736d662ea63d2dac42a25dd020a4e4367aea693efb6",
+      "reference_sha256": "59444a9793b14343fc0cd945a2840f501a9a1bc9573bcb0cb71ae3425b6f547b",
+      "reproduced_sha256": "59444a9793b14343fc0cd945a2840f501a9a1bc9573bcb0cb71ae3425b6f547b",
+      "all_fields_match": true,
+      "summary": {
+        "bse_low": {
+          "fixed": {
+            "mae_pp": 4.585528373718262,
+            "bias_pp": -3.604006767272949,
+            "mean_iou": 0.7610071572763225
+          },
+          "nested": {
+            "mae_pp": 3.4113407135009766,
+            "bias_pp": 0.5137761433919271,
+            "mean_iou": 0.7772523755530566
+          }
+        },
+        "bse_high": {
+          "fixed": {
+            "mae_pp": 6.159416834513347,
+            "bias_pp": -3.6092440287272134,
+            "mean_iou": 0.7519321815073292
+          },
+          "nested": {
+            "mae_pp": 4.878648122151692,
+            "bias_pp": -0.04466374715169271,
+            "mean_iou": 0.7719570192251203
+          }
+        }
+      }
+    },
+    "policy": {
+      "source_sha256": "377876c558da5ae7cb44c5e38973f4d507d9a727588dea3b51928978b0f18419",
+      "reference_sha256": "d662728f1f88a4d47495c9ed00d3f864a24571891ffbc5cd7ee04367b0ec6303",
+      "reproduced_sha256": "d662728f1f88a4d47495c9ed00d3f864a24571891ffbc5cd7ee04367b0ec6303",
+      "all_fields_match": true,
+      "summary": {
+        "adaptive": {
+          "coverage": 0.8333333333333334,
+          "accepted_mae_pp": 3.036785125732422,
+          "wrong_stop_rate_accepted": 0.1,
+          "wrong_stop_rate_all": 0.08333333333333333,
+          "mean_cost": 419430.39999999997
+        },
+        "always_bse_low": {
+          "coverage": 1.0,
+          "accepted_mae_pp": 3.4113407135009766,
+          "wrong_stop_rate_accepted": 0.16666666666666666,
+          "wrong_stop_rate_all": 0.16666666666666666,
+          "mean_cost": 419430.39999999997
+        },
+        "always_low_pair": {
+          "coverage": 1.0,
+          "accepted_mae_pp": 3.830265998840332,
+          "wrong_stop_rate_accepted": 0.3333333333333333,
+          "wrong_stop_rate_all": 0.3333333333333333,
+          "mean_cost": 838860.7999999999
+        },
+        "always_bse_pair": {
+          "coverage": 1.0,
+          "accepted_mae_pp": 3.9180835088094077,
+          "wrong_stop_rate_accepted": 0.25,
+          "wrong_stop_rate_all": 0.25,
+          "mean_cost": 10905190.4
+        },
+        "always_se_high_pair": {
+          "coverage": 1.0,
+          "accepted_mae_pp": 3.092670440673828,
+          "wrong_stop_rate_accepted": 0.3333333333333333,
+          "wrong_stop_rate_all": 0.3333333333333333,
+          "mean_cost": 10905190.4
+        },
+        "base_risk_gate": {
+          "coverage": 0.8333333333333334,
+          "accepted_mae_pp": 3.036785125732422,
+          "wrong_stop_rate_accepted": 0.1,
+          "wrong_stop_rate_all": 0.08333333333333333,
+          "mean_cost": 419430.39999999997
+        },
+        "matched_action_count_random": {
+          "coverage": 0.8333333333333334,
+          "accepted_mae_pp": 3.4046478271484375,
+          "wrong_stop_rate_accepted": 0.15080000000000005,
+          "wrong_stop_rate_all": 0.12566666666666665,
+          "mean_cost": 419430.4
+        },
+        "oracle_min_error_all_accept": {
+          "coverage": 1.0,
+          "accepted_mae_pp": 2.287022272745768,
+          "wrong_stop_rate_accepted": 0.16666666666666666,
+          "wrong_stop_rate_all": 0.16666666666666666,
+          "mean_cost": 4054493.8666666676
+        }
+      }
+    }
+  },
+  "data_sha256": {
+    "data\\processed\\images\\AsCast_Detail_Nital__bse_high.npy": "0359f24dd9cf453ea66855c517be240009e3cb25c867cf549ac3d0ce8a346ceb",
+    "data\\processed\\images\\AsCast_Detail_Nital__bse_low.npy": "035ddd22ed16c63bd14f54527f72101cc261c8faa1f743ee810594f60de3548e",
+    "data\\processed\\images\\AsCast_Detail_Nital__se_high.npy": "1eff4239a8a7a437424d4d407e134d06ebb8c68bf089ec3ecff2eba3e559f136",
+    "data\\processed\\images\\AsCast_Detail_Nital__se_low.npy": "14e86dfea89a9aa142580db5671e9c437c4cec42e3418909e6494acf0e981279",
+    "data\\processed\\images\\AsCast_Detail_Vilella__bse_high.npy": "01debbf9b129193017aa2c94757a6900d25be3a2feac545f39a659b72259563e",
+    "data\\processed\\images\\AsCast_Detail_Vilella__bse_low.npy": "30e45b8f3e8677a8ee06162824065890e5023cf0f3ef28aa99777553f1ec3ea7",
+    "data\\processed\\images\\AsCast_Detail_Vilella__se_high.npy": "363dedba54341071e558652cbb4f5164f30ddd53c185cced32d17fdf7bcf1621",
+    "data\\processed\\images\\AsCast_Detail_Vilella__se_low.npy": "253793960783029715e46eb6190bcf22adc7f8cc120efe5356f1c75f717e810e",
+    "data\\processed\\images\\AsCast_Overview_Nital__bse_high.npy": "a9e263073bc6fa8ef6529d1f0bf94d4d27307e6280f8533efd89296f6f19f4b8",
+    "data\\processed\\images\\AsCast_Overview_Nital__bse_low.npy": "4c633fec8bbe863e4f08202aa541c42abbf0e0c906d2654841f75a864f6a704e",
+    "data\\processed\\images\\AsCast_Overview_Nital__se_high.npy": "5eccf6b6b98076529aa9bd62f8605fd4877f628c6dd1e3b76a7e36d48527fc83",
+    "data\\processed\\images\\AsCast_Overview_Nital__se_low.npy": "5b853d854d734b3cd858192edfe8462531776967720d193771c4d0df6ce6b033",
+    "data\\processed\\images\\AsCast_Overview_Vilella__bse_high.npy": "3342d62396fb4f9011c8d78e2032a5fe68c4d0318a0a70f0cad9d6be75b456ac",
+    "data\\processed\\images\\AsCast_Overview_Vilella__bse_low.npy": "cc5eb308dd91b963660d5cb5cefe217dcc954562896951d2398422833ef01729",
+    "data\\processed\\images\\AsCast_Overview_Vilella__se_high.npy": "2df4fac4cb1ab881f3908d37501e0ad6bf050b92de4c498ccb526c776507f4c4",
+    "data\\processed\\images\\AsCast_Overview_Vilella__se_low.npy": "5475be704e44481a694dded511527f54cb2da974457c3b4d566231f78bc9cb55",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Nital__bse_high.npy": "3489262e80096d8ce866c14f3300d7eb58eaa765659a44e2b609f33103c3ccc2",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Nital__bse_low.npy": "695c6892632d40d4d3fd7985e04ef943eb1f6617544dd8a0782b5fe3fbb689cd",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Nital__se_high.npy": "3e54bd61fd1026af2164dd4f9b8342703b19b3705202f4dc3e6141fd987b6e37",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Nital__se_low.npy": "388b8c8b96a1b65ccc1050f6f973521bc6d930db44d6480827ef6a545d53d85e",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Vilella__bse_high.npy": "8cdebd5ec12eb3816416e73ccce9082d65b3623dccc2e11316b3bc55f24e2a2f",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Vilella__bse_low.npy": "73cf0561bc52f090ae2ef686f8df96f1cd99a2fadbbb9f9e9cfc17229d67bd08",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Vilella__se_high.npy": "087d19e1642c06c7bb0d9af4b7d3fe5ae7408dd3d0b55afcae325529ef1bbf27",
+    "data\\processed\\images\\Q980_0h_WC_Detail_Vilella__se_low.npy": "c0bfa3be3d0267404dde34d11c827848006aa96b3e62c0c1abeb7bc7bae2af49",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Nital__bse_high.npy": "3abc9daba814c3c089f4a1b13421c5520ba5a03757a88a2a60dd9feb8a594e3f",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Nital__bse_low.npy": "604f02c7d1e7dc2770de8a722365e08c1054ec7d51531ec71e65f920f4e9ade4",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Nital__se_high.npy": "0af9ddb69457a688d6be43253a2fd72b4c200c11f84da0f5b0b0dc459a5fce97",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Nital__se_low.npy": "3422752b78c1ba38cbdc92713d4f913ce6cf0b659174d1f85ddbcbd3b4f467cd",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Vilella__bse_high.npy": "5f61d6d001be8a5532d3fa200ce583e615a0246b70c11afddcb225990438e407",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Vilella__bse_low.npy": "ac93aadb5faee97ab8526af038757da36adc45f33606c114deab8d3e2bec5669",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Vilella__se_high.npy": "c84338d0757fc5d3d5766a20c92091bf6ef9e73986166a9e6abdac31b4997c5e",
+    "data\\processed\\images\\Q980_0h_WC_Overview_Vilella__se_low.npy": "1e2cadb12f32002a6f42e82584dbe0efb3a44a7d1a33e58b22b8cdac0b6dcad1",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Nital__bse_high.npy": "83871d4d40a34a7b4b75b78886d8148ad471bb7e400f26e2eac74a0cdf899c0f",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Nital__bse_low.npy": "cc5f5607a37ccba018ee6267a9b5676aab319a6e744256fb33699f87116a1fd2",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Nital__se_high.npy": "f49150b7ea22c968124cf99699746a9e7d598db454b98ce3a3e8b2074560b253",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Nital__se_low.npy": "bcb9127fdd2f26b5438cead7982aa67bbdae9fab603392fdbfbd88cf5cd14803",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Vilella__bse_high.npy": "cdc63ea4bf680215f61cba84f3cdf15e856c646931ac2b91dc7b4658b0ab8c18",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Vilella__bse_low.npy": "c4c63fd8adcbfad1a59f3f5bde04f21f279970fe435b325059fc6f79c226528d",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Vilella__se_high.npy": "742e746ed97ee913dd8f6e2c8af0d24d58af2ff8a601c23588263ea95d07c559",
+    "data\\processed\\images\\Q980_9h_AC_Detail_Vilella__se_low.npy": "18091de30579639670f5026c76cc8169844c1f75fd5b89a9b0f07db97f734f90",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Nital__bse_high.npy": "bc022021a5aa837cc5251d86a9702cb9243bfa2cfa8c216e937b68694e741a15",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Nital__bse_low.npy": "981f39a0b99c2d30f948c35550e4cd69e02fcf98d1e75707820391f32057b7e0",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Nital__se_high.npy": "864d157abaae9322fa1cb2f9278a67e63d20a53587b236e8468e3caac001a5fb",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Nital__se_low.npy": "42aef6083d1e5db8e0a599cede257382a1d2c37eb7d5fac60ad4d0f5b06e47cf",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Vilella__bse_high.npy": "e69af8cb457b10ac9ddae1c526758630c26e2cfca8374fb35348a33ea9958967",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Vilella__bse_low.npy": "2c7cccef4bb9b7a62d22ce9860e52111f0c3f72e23e174862d04fc51f8f05bd5",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Vilella__se_high.npy": "500099a80448314236570f26aaebc5ba0f6208b576ab2764745dd34a2856ed80",
+    "data\\processed\\images\\Q980_9h_AC_Overview_Vilella__se_low.npy": "190c759394f57b5d829a974abc834941ce0bd6a48e0e43877c31a89d6654ac43",
+    "data\\processed\\index.json": "badcc735e593e86c151793fbf076c57ab0be91b3e411b4387a674dd9b0a129cf",
+    "data\\processed\\labels\\AsCast_Detail_Nital.npy": "60f311a8a745937481e80970ab79e6cade457e97ccc86df4686e646edd614197",
+    "data\\processed\\labels\\AsCast_Detail_Vilella.npy": "67b782f4898f8a51076180f6d100f7723b1b66bcc0e3bfea231a9f3e41f4956d",
+    "data\\processed\\labels\\AsCast_Overview_Nital.npy": "ee9f6f20dc3d31e3239944db9a164a5d8aad75984ad448f837271a8c28d0825d",
+    "data\\processed\\labels\\AsCast_Overview_Vilella.npy": "c0c243e6ebc0d1aead9e15bccca90951126c48ac02c5d2cc438301dff486b65a",
+    "data\\processed\\labels\\Q980_0h_WC_Detail_Nital.npy": "e4441a0ba59c00ecce676fffad3540c0d8851f444cd4d2bc50f4617fa4f43a49",
+    "data\\processed\\labels\\Q980_0h_WC_Detail_Vilella.npy": "fb212663f5689720c050676ba260eb04bde13e67a732b2febbabe01f6c0361fc",
+    "data\\processed\\labels\\Q980_0h_WC_Overview_Nital.npy": "a747897a98314306fa178317bb10f8f5dff0a46bb9928139396d759bf80cb4c6",
+    "data\\processed\\labels\\Q980_0h_WC_Overview_Vilella.npy": "0ec53f5477a55615c47b091183f7b0e3d322828c7ea76e85872a72af97f258ca",
+    "data\\processed\\labels\\Q980_9h_AC_Detail_Nital.npy": "6b3d267509b57581ba81d9668490bb208e5199c2af297c0e7b7b6e7f7f5d2e71",
+    "data\\processed\\labels\\Q980_9h_AC_Detail_Vilella.npy": "ce2e8f6fd4ca1285fb5f23834fd2d218b464dd3ca6a1602c27c3d12454c9bbd6",
+    "data\\processed\\labels\\Q980_9h_AC_Overview_Nital.npy": "f9a35fa2aba6dacbaedbb831d59fc94d525a216f4b83e9f33b786425472fcd42",
+    "data\\processed\\labels\\Q980_9h_AC_Overview_Vilella.npy": "d823e8e47cc79d77d9272ae49f33b9ad70177b62308c7c2e4c2de290f0b1fd37"
+  },
+  "starter_tests_passed": true
+}

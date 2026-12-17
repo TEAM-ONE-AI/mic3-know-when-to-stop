@@ -1,0 +1,11 @@
+# Original verified core replay environment (Windows)
+Python 3.14.4
+numpy==2.4.4
+# Remaining optional dependencies are constrained in requirements.txt.
+# This is a core version record, not a complete transitive pip freeze.
+
+# Packaging verification environment (Linux)
+# All seven cached stages and the seven new regression tests passed.
+Python 3.12.16
+numpy==2.3.5
+matplotlib==3.10.8

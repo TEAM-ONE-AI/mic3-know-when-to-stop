@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this submission and the original HCCI dataset when using these results; see data/README.md."
+title: "Know When to Stop: adaptive SEM acquisition for carbide-area measurement"
+type: software
+authors:
+  - name: "Team One"
+version: 0.1.0
+references:
+  - type: data
+    title: "A Systematically Designed Open-Access SEM Dataset and Robustness Benchmark for Machine Learning-Based Microstructure Segmentation: A High-Chromium Cast Iron Case Study"
+    authors:
+      - family-names: Bachmann
+        given-names: Björn-Ivo
+      - family-names: Stiefel
+        given-names: Marie
+      - family-names: Müller
+        given-names: Martin
+      - family-names: Mücklich
+        given-names: Frank Thomas
+    doi: 10.5281/zenodo.21931379
+    year: 2026

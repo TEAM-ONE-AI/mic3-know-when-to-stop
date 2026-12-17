@@ -1,0 +1,9 @@
+# Replay settings, not tunable model hyperparameters.
+[replay]
+default_output = "reproduced"
+absolute_tolerance = 2e-8
+relative_tolerance = 2e-8
+
+[official]
+absolute_tolerance = 1e-7
+relative_tolerance = 1e-6
